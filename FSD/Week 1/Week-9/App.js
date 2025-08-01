@@ -1,0 +1,1 @@
+function App() { return <h1>Voting App</h1>; } export default App;

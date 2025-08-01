@@ -1,0 +1,1 @@
+db.collection('users').updateOne({name: 'John'}, {$set: {age: 30}});

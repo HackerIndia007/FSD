@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Split Layout</title>
+    <style>
+        /* Basic reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Left side (navigation) */
+        .left {
+            width: 25%;
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-right: 2px solid #ccc;
+        }
+
+        .left ul {
+            list-style: none;
+        }
+
+        .left li {
+            margin-bottom: 10px;
+        }
+
+        .left a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Right side (content) */
+        .right {
+            flex-grow: 1;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="left">
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="content1.html" target="content">Content 1</a></li>
+            <li><a href="content2.html" target="content">Content 2</a></li>
+            <li><a href="content3.html" target="content">Content 3</a></li>
+        </ul>
+    </div>
+
+    <div class="right">
+        <iframe name="content" src="content1.html" width="100%" height="100%" style="border: none;"></iframe>
+    </div>
+
+</body>
+</html>
